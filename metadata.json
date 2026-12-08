@@ -1,0 +1,6 @@
+{
+  "name": "PlaceMate – Placement Preparation Tracker",
+  "description": "Track campus placement interviews, study hours, mock quizzes, practice tasks, and your resume in one clean workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
